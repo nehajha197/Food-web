@@ -1,0 +1,17 @@
+extend: {
+    colors: {
+        brightColor: "#F4511F",
+        backgroundColor: "#b7bca9",
+        lightText: "#959595",
+    },
+    },
+
+
+
+Elevate Your Inner Foodie with Every Bite.
+
+Indulge in a symphony of flavors, where each plate is a canvas for culinary excellence.
+
+FoodieWeb@gmail.com
++ 98 786 567 565
+Social media
